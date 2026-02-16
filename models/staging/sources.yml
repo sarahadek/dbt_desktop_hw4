@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: raw_data
+    database: ny_taxi_rides  # This is your Catalog
+    schema: prod             # <--- CHANGE THIS from 'main' to 'prod'
+    tables:
+      - name: green_tripdata
+      - name: yellow_tripdata

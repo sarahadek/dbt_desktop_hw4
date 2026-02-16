@@ -1,0 +1,10 @@
+version: 2
+
+models:
+  - name: fct_trips
+    columns:
+      - name: trip_id
+        description: "Primary key for the trips table, generated via hash."
+        tests:
+          - unique
+          - not_null
